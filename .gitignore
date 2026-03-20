@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+
+# IDE
+.idea/
+*.iml
+
+# Local caches
+.pytest_cache/
+.mypy_cache/
+
+restart.sh
+TODO.md
